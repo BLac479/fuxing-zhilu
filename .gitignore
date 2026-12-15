@@ -1,0 +1,8 @@
+﻿# Windows
+Thumbs.db
+desktop.ini
+
+# build output
+*.pyc
+__pycache__/
+*.log
